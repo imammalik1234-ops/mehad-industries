@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">MEHAD website architecture</title>
+<desc id="desc">Structured content and responsive media feed a custom Node.js static generator. Generated HTML and CSS are enhanced by small JavaScript modules for navigation, motion and enquiry review. Build checks, Playwright and axe-core verify the output.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10" fill="#bd9547"/></marker></defs>
+<rect width="1200" height="630" rx="24" fill="#101820"/>
+<rect x="48" y="48" width="36" height="3" fill="#ddbc7d"/>
+<text x="98" y="56" fill="#ddbc7d" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">ENGINEERED FOR CLARITY</text>
+<text x="48" y="110" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">A static foundation. A responsive experience.</text>
+<text x="48" y="145" fill="#c2cdd3" font-family="Arial,sans-serif" font-size="19">Shared structure at build time. Focused interactions in the browser.</text>
+<g font-family="Arial,sans-serif">
+<rect x="48" y="206" width="242" height="256" rx="14" fill="#1a2933" stroke="#3a4b55"/>
+<text x="70" y="240" fill="#ddbc7d" font-size="14" font-weight="700" letter-spacing="2">01 / INPUTS</text>
+<text x="70" y="287" fill="#fff" font-size="24" font-weight="700">Shared content</text>
+<text x="70" y="320" fill="#c2cdd3" font-size="18">Copy &amp; configuration</text>
+<text x="70" y="351" fill="#c2cdd3" font-size="18">Reusable templates</text>
+<path d="M70 377H268" stroke="#3a4b55"/>
+<text x="70" y="407" fill="#c2cdd3" font-size="18">Responsive WebP / SVG</text>
+<text x="70" y="435" fill="#c2cdd3" font-size="18">Fonts &amp; adaptive films</text>
+<path d="M301 334H329" stroke="#bd9547" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="344" y="206" width="242" height="256" rx="14" fill="#244237" stroke="#567564"/>
+<text x="366" y="240" fill="#ddbc7d" font-size="14" font-weight="700" letter-spacing="2">02 / BUILD</text>
+<text x="366" y="287" fill="#fff" font-size="24" font-weight="700">Static generator</text>
+<text x="366" y="320" fill="#d5e0d9" font-size="18">Node.js ES modules</text>
+<text x="366" y="351" fill="#d5e0d9" font-size="18">Distinct page layouts</text>
+<path d="M366 377H564" stroke="#567564"/>
+<text x="366" y="407" fill="#d5e0d9" font-size="18">Metadata &amp; references</text>
+<text x="366" y="435" fill="#d5e0d9" font-size="18">No runtime packages</text>
+<path d="M597 334H625" stroke="#bd9547" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="640" y="206" width="226" height="256" rx="14" fill="#1a2933" stroke="#3a4b55"/>
+<text x="662" y="240" fill="#ddbc7d" font-size="14" font-weight="700" letter-spacing="2">03 / OUTPUT</text>
+<text x="662" y="287" fill="#fff" font-size="24" font-weight="700">Static pages</text>
+<text x="662" y="320" fill="#c2cdd3" font-size="18">Semantic HTML</text>
+<text x="662" y="351" fill="#c2cdd3" font-size="18">Responsive CSS</text>
+<path d="M662 377H844" stroke="#3a4b55"/>
+<text x="662" y="407" fill="#c2cdd3" font-size="18">8 primary pages</text>
+<text x="662" y="435" fill="#c2cdd3" font-size="18">Privacy &amp; real 404</text>
+<path d="M877 334H905" stroke="#bd9547" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="920" y="206" width="232" height="256" rx="14" fill="#1a2933" stroke="#3a4b55"/>
+<text x="942" y="240" fill="#ddbc7d" font-size="14" font-weight="700" letter-spacing="2">04 / BROWSER</text>
+<text x="942" y="287" fill="#fff" font-size="24" font-weight="700">Small modules</text>
+<text x="942" y="320" fill="#c2cdd3" font-size="18">Navigation &amp; focus</text>
+<text x="942" y="351" fill="#c2cdd3" font-size="18">Playback &amp; preferences</text>
+<path d="M942 377H1130" stroke="#3a4b55"/>
+<text x="942" y="407" fill="#c2cdd3" font-size="18">Enquiry review / copy</text>
+<text x="942" y="435" fill="#c2cdd3" font-size="18">15.0 KiB JavaScript</text>
+<rect x="48" y="502" width="1104" height="78" rx="12" fill="#1d2c35" stroke="#3a4b55"/>
+<text x="72" y="536" fill="#ddbc7d" font-size="14" font-weight="700" letter-spacing="2">VERIFICATION</text>
+<text x="72" y="561" fill="#fff" font-size="18">Build validation</text>
+<text x="363" y="550" fill="#fff" font-size="20">Playwright · Chrome / Edge</text>
+<text x="779" y="550" fill="#fff" font-size="20">axe-core · Responsive checks</text>
+</g></svg>
